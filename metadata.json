@@ -1,0 +1,6 @@
+{
+  "name": "SAM3 Edge Studio",
+  "description": "Zero-server browser edge object segmentation and COCO image annotation workspace powered by rusen/sam3-browser-int8 ONNX with JustFS parallel chunked loading and live camera support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
